@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShieldedBounty (testnet)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/theme-cypher.css" id="theme">
+</head>
+<body>
+<header class="top">
+  <a href="#/" class="brand"><span class="z">Z</span> ShieldedBounty <span class="tag">testnet</span></a>
+  <nav>
+    <a href="#/">Bounties</a>
+    <a href="#/guide">How it works</a>
+    <a href="#/check">Check a GHSA</a>
+    <a href="#/account" class="muted">Project login</a>
+  </nav>
+</header>
+<div class="ticker" id="ticker" hidden><div class="run" id="tickrun"></div></div>
+<main id="view"></main>
+<footer>Every report's date, deposit and verdict live on Zcash. Reports stay private on GitHub; only the GHSA ID travels, in the payment memo.
+  Testnet demo; project pages marked "unofficial" are built from public policies.
+  · <a href="#" id="themeToggle">switch theme</a></footer>
+<script src="/lib/qrcode.js"></script>
+<script type="module" src="/app.js"></script>
+</body>
+</html>
