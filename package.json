@@ -1,0 +1,15 @@
+{
+  "name": "shieldedbounty",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A public, Zcash-native bug bounty hub (testnet demo).",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@zcashlabs/zcash.js": "^2.0.1"
+  }
+}
