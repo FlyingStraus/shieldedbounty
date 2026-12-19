@@ -1,0 +1,47 @@
+/* Cypherpunk theme in Zcash colours: black, Zcash yellow #F3B724, burgundy #271219, Inter + mono. */
+:root{--bg:#000;--card:#0b0a09;--line:#2a2418;--txt:#f3f1ef;--mut:#a39d93;--gold:#F3B724;--ok:#7CFF9B;--warn:#F3B724;--bad:#ff5c7a;--plum:#271219;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace}
+body{font-family:Inter,system-ui,-apple-system,sans-serif;background:
+  radial-gradient(1200px 500px at 80% -10%,rgba(243,183,36,.10),transparent 60%),
+  radial-gradient(900px 400px at -10% 10%,rgba(39,18,25,.9),transparent 60%),
+  repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 3px),#000}
+.top{border-bottom:1px solid var(--gold);background:rgba(0,0,0,.75);backdrop-filter:blur(6px);position:sticky;top:0;z-index:5}
+.brand{font-family:var(--mono);letter-spacing:.04em;text-transform:uppercase}
+.brand .z{color:var(--gold);text-shadow:0 0 12px rgba(243,183,36,.8)}
+.tag{background:transparent;color:var(--gold);border:1px solid var(--gold);font-family:var(--mono)}
+nav a{font-family:var(--mono);text-transform:uppercase;font-size:12px;letter-spacing:.08em}
+nav a.on{color:var(--gold);text-shadow:0 0 8px rgba(243,183,36,.6)}
+h1{font-size:40px;font-weight:800;letter-spacing:-.02em;line-height:1.05}
+h1::after{content:"_";color:var(--gold);animation:blink 1s steps(1) infinite;margin-left:4px}
+h2{font-family:var(--mono);text-transform:uppercase;font-size:14px;letter-spacing:.14em;color:var(--gold)}
+h2::before{content:"// ";color:var(--mut)}
+.lead{color:#d9d4cc}
+.box,.card,.stat,.feed-item{background:linear-gradient(180deg,rgba(243,183,36,.04),rgba(0,0,0,0)) ,var(--card);border:1px solid var(--line);border-radius:4px}
+.stat b{font-family:var(--mono);color:var(--gold);text-shadow:0 0 14px rgba(243,183,36,.45)}
+.btn,button{border-radius:2px;font-family:var(--mono);text-transform:uppercase;letter-spacing:.06em;background:var(--gold);color:#000;box-shadow:0 0 0 1px var(--gold),0 0 18px rgba(243,183,36,.35)}
+.btn:hover,button:hover{filter:none;box-shadow:0 0 0 1px var(--gold),0 0 28px rgba(243,183,36,.7)}
+button.ghost{background:transparent;color:var(--gold);box-shadow:inset 0 0 0 1px var(--gold)}
+.btn.big{font-size:18px;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
+input,textarea,select{background:#050505;border:1px solid var(--line);border-radius:2px;font-family:var(--mono)}
+input:focus{outline:1px solid var(--gold);box-shadow:0 0 12px rgba(243,183,36,.3)}
+table.list tbody tr{transition:background .15s}table.list tbody tr:hover{background:rgba(243,183,36,.06)}
+th{font-family:var(--mono);text-transform:uppercase;font-size:11px;letter-spacing:.1em}
+td b{font-size:16px}
+.badge{border-radius:2px;font-family:var(--mono);text-transform:uppercase;font-size:11px;letter-spacing:.06em}
+.badge.ok{color:var(--ok);border-color:#1f4d2b;text-shadow:0 0 8px rgba(124,255,155,.4)}
+.badge.warn{color:var(--gold);border-color:#5a4512}
+.mono,code{color:#e9dcc0}
+.dot{background:var(--gold);box-shadow:0 0 10px var(--gold);animation:pulse 1.4s ease-in-out infinite}
+.feed-item.fresh{border-color:var(--gold);box-shadow:0 0 24px rgba(243,183,36,.35)}
+.toast{border-radius:2px;border-color:var(--gold);font-family:var(--mono);box-shadow:0 0 30px rgba(243,183,36,.45)}
+footer{font-family:var(--mono);font-size:11px;border-top:1px solid var(--line)}
+/* live ticker */
+.ticker{overflow:hidden;white-space:nowrap;border-bottom:1px solid var(--line);background:var(--plum);font-family:var(--mono);font-size:12px;color:#f3dca0}
+.ticker .run{display:inline-block;padding:6px 0;animation:tick 40s linear infinite}
+.ticker .run span{margin:0 28px}.ticker .run b{color:var(--gold)}
+/* glitch on hover for headings */
+h1:hover{animation:glitch .35s steps(2) 2}
+@keyframes blink{50%{opacity:0}}
+@keyframes pulse{50%{opacity:.35}}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes glitch{0%{text-shadow:2px 0 var(--gold),-2px 0 #ff2a6d}50%{text-shadow:-2px 0 var(--gold),2px 0 #05d9e8}100%{text-shadow:none}}

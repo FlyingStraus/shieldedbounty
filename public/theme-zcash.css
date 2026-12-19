@@ -1,0 +1,47 @@
+/* Matches z.cash: background #F3F1EF, text #271219, DM Serif Display headlines, Inter body,
+   uppercase letter-spaced nav and buttons, square corners, black/outlined buttons, Zcash yellow #F3B724 used sparingly. */
+:root{--bg:#F3F1EF;--card:#FFFFFF;--line:#E3DED7;--txt:#271219;--mut:#797576;--gold:#F3B724;--ok:#271219;--warn:#271219;--bad:#271219;
+  --mono:ui-monospace,SFMono-Regular,Menlo,monospace}
+body{font-family:Inter,system-ui,sans-serif;font-weight:300;background:var(--bg);color:var(--txt)}
+b,strong,th{font-weight:600}
+a{color:var(--txt);text-decoration:underline;text-underline-offset:3px}
+.top{background:var(--bg);border-bottom:1px solid var(--line);padding:18px 32px}
+.brand{color:var(--txt);font-weight:600;text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand .z{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--gold);color:#fff;font-size:20px}
+.tag{background:transparent;color:var(--mut);border:1px solid var(--line);border-radius:0;font-weight:500;letter-spacing:.12em;text-transform:uppercase;font-size:10px}
+nav{gap:36px}nav a{color:var(--mut);font-size:13px;font-weight:500;text-transform:uppercase;letter-spacing:.16em;text-decoration:none}
+nav a.on,nav a:hover{color:var(--txt)}
+main{max-width:1100px;padding:56px 32px 80px}
+h1{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:64px;line-height:1.05;letter-spacing:-.01em;margin-bottom:16px}
+h2{font-size:15px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-top:40px}
+h3{font-weight:600}
+.lead{font-size:18px;color:var(--txt);max-width:640px}
+.box,.card,.feed-item{background:var(--card);border:0;border-radius:0;box-shadow:0 1px 0 var(--line)}
+.stat{background:var(--card);border:0;border-radius:0;text-align:center;padding:22px 14px}
+.stat b{font-size:32px;font-weight:700;color:var(--txt)}
+.stat span{text-transform:uppercase;font-size:12px;letter-spacing:.06em;color:var(--mut)}
+.btn,button{background:#000;color:#fff;border-radius:0;border:1px solid #000;font-weight:500;font-size:12px;text-transform:uppercase;letter-spacing:.2em;text-decoration:none;padding:12px 22px;box-shadow:none}
+.btn:hover,button:hover{background:var(--txt);text-decoration:none;filter:none}
+button.ghost{background:transparent;color:var(--txt);border:1px solid var(--txt)}
+button.ghost:hover{background:var(--txt);color:#fff}
+.btn.big{font-size:13px;padding:18px}
+input,textarea,select{background:#fff;color:var(--txt);border:1px solid var(--line);border-radius:0;font-weight:400}
+input:focus{outline:1px solid var(--txt)}
+table{background:var(--card);border-collapse:collapse}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--mut);background:var(--card)}
+td,th{border-bottom:1px solid var(--line);padding:14px 12px}
+table.list td b{font-weight:600;font-size:16px}
+.badge{border-radius:0;border:1px solid var(--line);background:transparent;color:var(--mut);font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:500}
+.badge.ok{border-color:var(--txt);color:var(--txt)}
+.badge.warn{border-color:var(--gold);color:var(--txt);background:rgba(243,183,36,.12)}
+.badge.bad{border-color:var(--txt);color:var(--txt)}
+.mono,code{color:var(--txt);font-weight:400}code{background:#fff;border:1px solid var(--line);border-radius:0}
+.dot{background:var(--gold);box-shadow:none}
+.feed-item{padding:12px 16px}.feed-item.fresh{box-shadow:inset 3px 0 0 var(--gold)}
+.toast{background:#000;color:#fff;border:0;border-radius:0;font-size:14px}
+.qr svg{border:1px solid var(--line);border-radius:0}
+footer{color:var(--mut);border-top:1px solid var(--line);font-size:12px}
+.ticker{background:#000;color:#fff;font-size:12px;letter-spacing:.08em;text-transform:uppercase;overflow:hidden;white-space:nowrap}
+.ticker .run{display:inline-block;padding:9px 0;animation:tick 60s linear infinite}.ticker .run span{margin:0 36px}.ticker .run b{color:var(--gold);font-weight:600}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.vk{word-break:break-all;font-family:var(--mono);font-size:12px;background:#fff;border:1px solid var(--line);padding:12px}

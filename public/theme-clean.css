@@ -1,0 +1,39 @@
+/* Clean theme in the z.cash site's light palette: white, #F3F1EF / #F7F7F7, text #141529, Zcash yellow #F3B724, black. */
+:root{--bg:#F7F7F7;--card:#FFFFFF;--line:#E3DED7;--txt:#141529;--mut:#797576;--gold:#F3B724;--ok:#1f8a4c;--warn:#b07800;--bad:#c62f4b;
+  --mono:ui-monospace,SFMono-Regular,Menlo,monospace}
+body{font-family:Inter,system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--txt)}
+a{color:#000;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+.top{background:#000;border:0}
+.brand{color:#fff}.brand .z{color:var(--gold)}
+.tag{background:var(--gold);color:#000}
+nav a{color:#cbcbcb;text-decoration:none}nav a.on,nav a:hover{color:#fff}
+main{max-width:1060px}
+h1{font-size:38px;font-weight:800;letter-spacing:-.02em}
+h2{font-size:20px;font-weight:700}
+.lead{color:#4a4a55}
+.box,.card,.stat,.feed-item{background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 1px 2px rgba(20,21,41,.04),0 6px 20px rgba(20,21,41,.05)}
+.stat b{color:#000}
+.btn,button{background:#000;color:#fff;border-radius:999px;text-decoration:none;font-weight:600}
+.btn:hover,button:hover{background:var(--gold);color:#000;filter:none}
+.btn.big{background:var(--gold);color:#000;border-radius:12px;font-size:18px}
+.btn.big:hover{background:#000;color:#fff}
+button.ghost{background:#fff;color:#000;border:1px solid var(--line)}
+input,textarea,select{background:#fff;color:var(--txt);border:1px solid var(--line);border-radius:10px}
+input:focus{outline:2px solid var(--gold);border-color:transparent}
+table{background:var(--card);border-radius:12px;overflow:hidden;box-shadow:0 1px 2px rgba(20,21,41,.04)}
+th{background:#F3F1EF;color:#4a4a55}
+td,th{border-bottom:1px solid var(--line)}
+table.list tbody tr:hover{background:#FFFBEF}
+.badge{border-radius:999px;background:#F3F1EF;border-color:transparent;color:#4a4a55}
+.badge.ok{background:#E6F6EC;color:var(--ok)}
+.badge.warn{background:#FFF4D6;color:var(--warn)}
+.badge.bad{background:#FDE7EB;color:var(--bad)}
+.mono,code{color:#2b2b38}code{background:#F3F1EF;border-color:var(--line)}
+.dot{background:var(--gold);box-shadow:0 0 0 4px rgba(243,183,36,.25)}
+.feed-item.fresh{border-color:var(--gold);box-shadow:0 0 0 4px rgba(243,183,36,.25)}
+.toast{background:#000;color:#fff;border:0;border-radius:12px}
+.qr svg{border:1px solid var(--line)}
+footer{color:var(--mut);border-top:1px solid var(--line)}
+.ticker{background:#fff;border-bottom:1px solid var(--line);color:#141529;font-family:var(--mono);font-size:12px;overflow:hidden;white-space:nowrap}
+.ticker .run{display:inline-block;padding:6px 0;animation:tick 45s linear infinite}.ticker .run span{margin:0 28px}.ticker .run b{color:#000}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
