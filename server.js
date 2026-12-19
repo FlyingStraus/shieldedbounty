@@ -41,7 +41,7 @@ function stats(id) {
   const last = r.reduce((m, x) => (x.time && x.time > (m ?? 0) ? x.time : m), null);
   return { total: r.length, refunds: r.filter((x) => x.status === "refunded").length, open: r.filter((x) => x.status !== "refunded").length, lastTime: last };
 }
-const publicProject = (p) => ({ id: p.id, name: p.name, maintainer: p.maintainer, zns: p.zns, official: p.official, source: p.source,
+const publicProject = (p) => ({ id: p.id, name: p.name, maintainer: p.maintainer, zns: p.zns, znsDemo: !!p.znsDemo, official: p.official, source: p.source,
   github: p.github, address: p.address, viewingKey: p.viewingKey, rules: p.rules, stats: stats(p.id) });
 
 async function zns(name) {

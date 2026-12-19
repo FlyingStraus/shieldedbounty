@@ -80,7 +80,7 @@ async function project(id) {
       <div class="proj-main">
         <h1>${esc(p.name)}</h1>
         <p class="note">${esc(p.maintainer)} ${p.official ? `· <span class="badge ok">demo project</span>` : `· <span class="badge warn">unofficial example, from <a href="${esc(p.source)}" target="_blank">their SECURITY.md</a></span>`}
-          ${p.github ? `· <a href="${esc(p.github)}" target="_blank">GitHub</a>` : ""} · <span class="badge" data-zns="${esc(p.zns)}">${esc(p.zns)}.zcash</span></p>
+          ${p.github ? `· <a href="${esc(p.github)}" target="_blank">GitHub</a>` : ""} · <span class="badge" data-zns="${esc(p.zns)}" data-demo="${p.znsDemo ? 1 : ""}">${esc(p.zns)}.zcash</span></p>
         <div class="box"><b>What to submit</b>
           <ol class="steps"><li>Report the bug the way this project asks (below). Copy the GHSA ID it gives you.</li>
           <li>Click <b>Submit bug</b>, paste the GHSA ID, pay ${esc(r.deposit_taz)} TAZ from your wallet's public address. The GHSA ID goes in the payment memo.</li>
@@ -217,7 +217,7 @@ async function resolveNames() {
   for (const el of document.querySelectorAll("[data-zns]")) {
     try {
       const r = await api(`zns/${encodeURIComponent(el.dataset.zns)}`);
-      el.textContent = `${el.dataset.zns}.zcash ${r.address ? "✓ ZNS" : "· not registered"}`;
+      el.textContent = `${el.dataset.zns}.zcash ${r.address ? "✓ ZNS" : "· not registered"}${el.dataset.demo ? " · demo name, not this address" : ""}`;
       if (r.address) el.classList.add("ok");
     } catch { /* leave as is */ }
   }

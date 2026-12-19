@@ -5,7 +5,7 @@
       "id": "zebra",
       "name": "Zebra",
       "maintainer": "Zcash Foundation",
-      "zns": "zebra-bounty",
+      "zns": "knowwhoyoupay",
       "official": false,
       "source": "https://github.com/ZcashFoundation/zebra/blob/main/SECURITY.md",
       "rules": {
@@ -50,13 +50,14 @@
       "github": "https://github.com/ZcashFoundation/zebra",
       "address": "utest12qf5lw8gaev4mxzxhdqrupjky8hp76yp2pekt6y6k6jnew2gkcn8mu06wzxzzz5etgqectpvsrlj3ckyvp3ftvlc97c4f4tt756da0ecqa33faeepggv9m95mmsc9w2mu6leeu8jfjydd4x08s4vvyalkml45vxzesxzwqqgruls4rj8",
       "viewingKey": "uviewtest1lyqjzkga3nn6k4nuxhvmxa6atcp7t6ccte5l2w4rhxdfcn68dpwyt367scq7hyuhmvm8dgwuyl9r9t796d8pa4zlddtnqnyr2472mtu5xzhnjs3yg974r49zwadhvdfwe650sls2vwkramgtgcwar507w8tffc02amlc46q3ycjn2feuuzt6w53uavzvhgsvv5e9xgqk35queumsp8tu5vsc2k90fr0nz83alcd2wxezveuk0m62fprh33mux4wdffufpnpjfkcg5ty4ux0v8j4j262cwgpt3fc3h49ssass600ml4nrdtjktnkssfu728hee6j45e4wvgh6pwdfztdkpuaww5682zymapmv8vx6g7un4tlrd2zm3rz63p6a8vye4vctp84pg2e76shrn3vldw8lj7zvu2frfnw805nv5ytks6fwuzcycuzlrnl5p9xd70n0mnrdfevl6nll2kx4gs0k36drs52a8fzh3fgn8fjggq9swxkg",
-      "birthdayHeight": 4762902
+      "birthdayHeight": 4762902,
+      "znsDemo": true
     },
     {
       "id": "zingo",
       "name": "Zingo Wallet",
       "maintainer": "Zingo Labs",
-      "zns": "zingo-bounty",
+      "zns": "zingoknowsnames",
       "official": false,
       "source": "https://github.com/zingolabs/zingo-mobile/blob/dev/SECURITY.md",
       "github": "https://github.com/zingolabs/zingo-mobile",
@@ -80,13 +81,14 @@
       },
       "address": "utest1nv2ma7d9pc84qcpl3u48tham3nw36mwycxqj90tzcw2t3t84fujmd8m2mfd6xn2em28spsd4e8248dp04ql9qna7xsj3ayfrd9al7m89msmu3kf8nxz36wttvmddmwuuwvus944f9ke8xu5x9gn5wep9j57mjwzkfuzcw066mvvay53v",
       "viewingKey": "uviewtest1rehc2yquhptexh2egrdlr2thr7mj58s9v0dfl6cmjnf409dcg3e8kn6w6xcr5e3ex365d9rc59laws90nk79dw38p4ygkhme673x3qh4p64058q49pau5q4h24gr04h3gqrqx6lyjum7mkglzk3dv5mxs3trhgcscxxq0vp5cgmfgwskc4lsnwv6hjd5zupkqjm6waq0u5qymhl6jcqnx2z2e9s6d0hr6epeek2qddm4l54lv2mzzz7dhd7940yskgzzkkqh4p23af5hlpap7ga8er5960vehracjn4u7x2nnd55va4tfwc38rjeumgsp4emepchg37fhpj2tcqarntx2rrvk6cdddq2x9vsvsdh48fpfdcxmxwrqhjs8qzt0640kwm0vp7407g8e4jg88ugdgtzdfyverp97yzf8g99qq48dc68axhhcc5k0w63favjzatvzj404fmf7g6g2ntp03sedkqgkqtvkzkjadasrt6lvs0dv6ee",
-      "birthdayHeight": 4762902
+      "birthdayHeight": 4762902,
+      "znsDemo": true
     },
     {
       "id": "demo-wallet",
       "name": "Demo Wallet",
       "maintainer": "Hackathon demo project",
-      "zns": "demo-wallet-bounty",
+      "zns": "demowalletbounty",
       "official": true,
       "source": "",
       "rules": {
