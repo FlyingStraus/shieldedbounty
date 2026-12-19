@@ -243,7 +243,11 @@ async function ticker() {
     const el = document.getElementById("ticker"), run = document.getElementById("tickrun");
     if (!items.length) return;
     const bits = items.map((r) => `<span>New report · <b>${esc(r.projectName)}</b> · ${esc(ago(r.time))} · ${r.status === "refunded" ? "REFUNDED" : "OPEN"}</span>`).join("");
-    run.innerHTML = bits + bits; el.hidden = false;
+    // Repeat until one half is wider than the screen, then double it: the -50% scroll loops with no gap.
+    el.hidden = false; run.innerHTML = bits;
+    let half = bits; while (run.scrollWidth < innerWidth * 1.2 && half.length < 200000) { half += bits; run.innerHTML = half; }
+    run.innerHTML = half + half;
+    run.style.animationDuration = `${Math.max(20, run.scrollWidth / 2 / 60)}s`;
   } catch { /* ticker is optional */ }
 }
 // Themes: cypher (Zcash dark), clean (z.cash light), plain. ?theme=clean also works.
