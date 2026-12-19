@@ -1,0 +1,135 @@
+{
+  "note": "Testnet demo. Project pages are unofficial examples built from each project's public security policy; no project has signed up.",
+  "projects": [
+    {
+      "id": "zebra",
+      "name": "Zebra",
+      "maintainer": "Zcash Foundation",
+      "zns": "zebra-bounty",
+      "official": false,
+      "source": "https://github.com/ZcashFoundation/zebra/blob/main/SECURITY.md",
+      "rules": {
+        "version": "2026-12-19",
+        "scope": [
+          "The latest Zebra release or the current main branch (state the exact version or commit you tested).",
+          "Reports reproduced only on older releases, forks or modified builds are out of scope."
+        ],
+        "critical_means": "Consensus divergence or a chain split, loss or counterfeiting of funds, a persistent node halt, state corruption, or remote compromise of a node.",
+        "how_to_report": [
+          "Critical: a new Signal group with the Zcash Foundation security handles listed in Zebra's SECURITY.md.",
+          "Everything else: GitHub \"Report a vulnerability\" at github.com/ZcashFoundation/zebra/security/advisories.",
+          "Fallback only: security@zfnd.org with their PGP key."
+        ],
+        "payout": "Zebra does not pay for reports (\"We do not currently operate a bug bounty program\"). The path today is a coinholder retroactive grant on the Zcash forum.",
+        "credit": "A GitHub advisory (and a CVE where it fits) for bugs in a tagged release; credit in the issue, the fix and the release notes for bugs only in unreleased code.",
+        "deposit_taz": "0.005",
+        "refund_when": "The report brought value to the project.",
+        "disclosure": "Coordinated release by the Zcash Foundation; the researcher may publish the report after the fix if both sides agree.",
+        "response": "Not stated in their policy.",
+        "severity": [
+          {
+            "level": "Critical",
+            "means": "At scale, directly breaks a core tenet: counterfeiting or supply inflation, broad loss of funds, permanent freezing or a chain split needing a hard fork, network-wide deanonymization, or remote code execution across many nodes."
+          },
+          {
+            "level": "High",
+            "means": "The same harms for specific users or at limited scale, or a clear stepping stone to them: temporary chain split or freezing, RCE on a default node, theft of keys from a node or wallet, targeted deanonymization, or weakening a defense-in-depth control."
+          },
+          {
+            "level": "Medium",
+            "means": "Under best-practice operation, stops a single node or wallet from working reliably, without loss of funds, reversal or loss of privacy (e.g. silently falling behind the tip, missing incoming shielded payments until restart)."
+          },
+          {
+            "level": "Low",
+            "means": "Makes misconfiguration, social engineering or misinformation easier: misleading logs, risky defaults with weak docs, footgun flags."
+          }
+        ],
+        "severity_source": "Severity levels adapted from the ZCG Vulnerability Bounty Program (Apr 2026, closed 26 May 2026), itself based on Immunefi's Severity Classification System v2.3, around Zcash's four core tenets: issuance and supply, privacy, store of value, finalization.",
+        "duplicates": "Not first-to-file: the reward goes to the report that lets the team start fixing (as in the ZCG programme). The on-chain date still shows who filed when."
+      },
+      "github": "https://github.com/ZcashFoundation/zebra",
+      "address": "utest12qf5lw8gaev4mxzxhdqrupjky8hp76yp2pekt6y6k6jnew2gkcn8mu06wzxzzz5etgqectpvsrlj3ckyvp3ftvlc97c4f4tt756da0ecqa33faeepggv9m95mmsc9w2mu6leeu8jfjydd4x08s4vvyalkml45vxzesxzwqqgruls4rj8",
+      "viewingKey": "uviewtest1lyqjzkga3nn6k4nuxhvmxa6atcp7t6ccte5l2w4rhxdfcn68dpwyt367scq7hyuhmvm8dgwuyl9r9t796d8pa4zlddtnqnyr2472mtu5xzhnjs3yg974r49zwadhvdfwe650sls2vwkramgtgcwar507w8tffc02amlc46q3ycjn2feuuzt6w53uavzvhgsvv5e9xgqk35queumsp8tu5vsc2k90fr0nz83alcd2wxezveuk0m62fprh33mux4wdffufpnpjfkcg5ty4ux0v8j4j262cwgpt3fc3h49ssass600ml4nrdtjktnkssfu728hee6j45e4wvgh6pwdfztdkpuaww5682zymapmv8vx6g7un4tlrd2zm3rz63p6a8vye4vctp84pg2e76shrn3vldw8lj7zvu2frfnw805nv5ytks6fwuzcycuzlrnl5p9xd70n0mnrdfevl6nll2kx4gs0k36drs52a8fzh3fgn8fjggq9swxkg",
+      "birthdayHeight": 4762902
+    },
+    {
+      "id": "zingo",
+      "name": "Zingo Wallet",
+      "maintainer": "Zingo Labs",
+      "zns": "zingo-bounty",
+      "official": false,
+      "source": "https://github.com/zingolabs/zingo-mobile/blob/dev/SECURITY.md",
+      "github": "https://github.com/zingolabs/zingo-mobile",
+      "rules": {
+        "version": "2026-12-19",
+        "scope": [
+          "Zingo on iOS and Android, latest released version only.",
+          "Private key or seed phrase exposure; unauthorized fund transfer or signing; auth bypasses; cryptographic weaknesses in shielded transaction handling; remote code execution or data exfiltration affecting app users."
+        ],
+        "critical_means": "Loss of user funds, key or seed exposure, or signing a transaction the user did not approve.",
+        "how_to_report": [
+          "Do not open a public GitHub issue.",
+          "Report privately by email: zingodisclosure@proton.me (their SECURITY.md), with impact, steps or a PoC, affected version and platform."
+        ],
+        "payout": "No bounty programme published. The path today is a coinholder retroactive grant on the Zcash forum.",
+        "credit": "Credit in the release notes if you wish.",
+        "response": "Acknowledgement within 72 hours, first assessment within 7 days.",
+        "deposit_taz": "0.005",
+        "refund_when": "The report brought value to the project.",
+        "disclosure": "Coordinated: a disclosure timeline agreed before any public announcement."
+      },
+      "address": "utest1nv2ma7d9pc84qcpl3u48tham3nw36mwycxqj90tzcw2t3t84fujmd8m2mfd6xn2em28spsd4e8248dp04ql9qna7xsj3ayfrd9al7m89msmu3kf8nxz36wttvmddmwuuwvus944f9ke8xu5x9gn5wep9j57mjwzkfuzcw066mvvay53v",
+      "viewingKey": "uviewtest1rehc2yquhptexh2egrdlr2thr7mj58s9v0dfl6cmjnf409dcg3e8kn6w6xcr5e3ex365d9rc59laws90nk79dw38p4ygkhme673x3qh4p64058q49pau5q4h24gr04h3gqrqx6lyjum7mkglzk3dv5mxs3trhgcscxxq0vp5cgmfgwskc4lsnwv6hjd5zupkqjm6waq0u5qymhl6jcqnx2z2e9s6d0hr6epeek2qddm4l54lv2mzzz7dhd7940yskgzzkkqh4p23af5hlpap7ga8er5960vehracjn4u7x2nnd55va4tfwc38rjeumgsp4emepchg37fhpj2tcqarntx2rrvk6cdddq2x9vsvsdh48fpfdcxmxwrqhjs8qzt0640kwm0vp7407g8e4jg88ugdgtzdfyverp97yzf8g99qq48dc68axhhcc5k0w63favjzatvzj404fmf7g6g2ntp03sedkqgkqtvkzkjadasrt6lvs0dv6ee",
+      "birthdayHeight": 4762902
+    },
+    {
+      "id": "demo-wallet",
+      "name": "Demo Wallet",
+      "maintainer": "Hackathon demo project",
+      "zns": "demo-wallet-bounty",
+      "official": true,
+      "source": "",
+      "rules": {
+        "version": "2026-12-19",
+        "scope": [
+          "The Demo Wallet web app and its key handling.",
+          "Out of scope: third-party services, social engineering, denial of service by volume."
+        ],
+        "critical_means": "Loss of user funds, key leakage, or signing a transaction the user did not approve.",
+        "how_to_report": [
+          "File a GitHub private report (Security > Report a vulnerability) on the project's repo."
+        ],
+        "payout": "Critical up to 2 TAZ, High up to 1 TAZ, Medium up to 0.3 TAZ, Low 0.05 TAZ (testnet demo amounts).",
+        "credit": "The GHSA advisory credits the reporter unless they ask not to be named.",
+        "deposit_taz": "0.005",
+        "refund_when": "The report brought value to the project.",
+        "disclosure": "After the fix, either side may publish the report; the hub verifies it against the on-chain hash.",
+        "response": "Acknowledgement within 3 days (demo).",
+        "severity": [
+          {
+            "level": "Critical",
+            "means": "At scale, directly breaks a core tenet: counterfeiting or supply inflation, broad loss of funds, permanent freezing or a chain split needing a hard fork, network-wide deanonymization, or remote code execution across many nodes."
+          },
+          {
+            "level": "High",
+            "means": "The same harms for specific users or at limited scale, or a clear stepping stone to them: temporary chain split or freezing, RCE on a default node, theft of keys from a node or wallet, targeted deanonymization, or weakening a defense-in-depth control."
+          },
+          {
+            "level": "Medium",
+            "means": "Under best-practice operation, stops a single node or wallet from working reliably, without loss of funds, reversal or loss of privacy (e.g. silently falling behind the tip, missing incoming shielded payments until restart)."
+          },
+          {
+            "level": "Low",
+            "means": "Makes misconfiguration, social engineering or misinformation easier: misleading logs, risky defaults with weak docs, footgun flags."
+          }
+        ],
+        "severity_source": "Severity levels adapted from the ZCG Vulnerability Bounty Program (Apr 2026, closed 26 May 2026), itself based on Immunefi's Severity Classification System v2.3, around Zcash's four core tenets: issuance and supply, privacy, store of value, finalization.",
+        "duplicates": "Not first-to-file: the reward goes to the report that lets the team start fixing (as in the ZCG programme). The on-chain date still shows who filed when."
+      },
+      "github": "",
+      "address": "utest14m07x82gxe8emrln5lkqp6smddwdpzmc3vas9lxfr2e76rlz2cnq99fheev9vmkgu79zgjnuyg2w9t5t2ydq85fhhjhhx4577jafutlyjus04tq2y5qhuzetnrhpgl2stpnu3z3k9lpr89s4y6w67ewcxkcfztevwr97jyktncggmrvj",
+      "viewingKey": "uviewtest1yldlr9auhecnyjd35psvx64mcxm6jrjlh6v67wmc0r2gcxvxjp09zzjpdexfh4w3mmytjwddlw08wyzjkd2mnl437e94cl2v92vmd2sa6lgcu6xhjd0z2rznvvkm4s7rv027x04256shavzvk3d3ltnx8eu0c6t4up7f4x5a48zjgxzjgrfw8jearjsf8406ls0jtu2ulhdva43q67a4raaa5uacxrce2jnrnevdx6n3zapw3uufj0n95k2x5cvc65574tku6ca8p6q9zjuuanyp9qgkv32vrargnr6ujdv5rqp4xc5vnwtr5zdv5vw5ux7xlpqfsvlllx0yr3rg4xheedkwnf5ysj9k7egx29tvaejdsxsnh3qgrexsy2gh56pfp4zg427j7lcej46dh8nq39dkl93uth4xep7g4qx3kw5d9hzjwuslf6932dwmvcgmclntwjkn9sdh0pavps2yy9puh89wy3s69tn84hy9c8l6yuddmuzl",
+      "birthdayHeight": 4762902
+    }
+  ]
+}
