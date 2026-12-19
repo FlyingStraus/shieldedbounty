@@ -47,5 +47,6 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;p
 @keyframes glow{0%{box-shadow:0 0 0 0 rgba(244,183,40,.6)}100%{box-shadow:0 0 0 12px rgba(244,183,40,0)}}
 /* long addresses and keys wrap instead of stretching the page */
 .proj-main,.proj-side{min-width:0}
-.mono,.vk,code,td{overflow-wrap:anywhere;word-break:break-all}
+.mono,.vk,code{overflow-wrap:anywhere;word-break:break-all}
+td{overflow-wrap:break-word}
 .vk{max-height:9em;overflow:auto}
